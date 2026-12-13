@@ -1,10 +1,9 @@
 import { defineConfig } from 'tsdown';
 
 export default defineConfig({
-    // one output file per source module, so dist/ keeps the layout package.json's "exports" point
-    // at; unlike plain tsc, relative imports get their .js extensions, so Node can load dist/ too.
-    // Dependencies and peers (core, smoke-ui, CodeMirror) stay imports, as before.
-    entry: ['src/**/*.ts', 'src/**/*.tsx'],
+    // (only re-exports of @n3rdw1z4rd/core/smoke-ui/node-graph now, and its stylesheet as it was;
+    // core stays a peer, and CodeMirror a dependency, so old apps keep the code panel)
+    entry: ['src/index.ts', 'src/worker.ts'],
     format: 'esm',
     unbundle: true,
     platform: 'neutral',
