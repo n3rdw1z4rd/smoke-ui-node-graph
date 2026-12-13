@@ -1,6 +1,6 @@
 {
   "name": "@n3rdw1z4rd/smoke-ui-node-graph",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "description": "Moved into @n3rdw1z4rd/core: this package only re-exports @n3rdw1z4rd/core/smoke-ui/node-graph, so old imports keep working.",
   "type": "module",
   "main": "./dist/index.js",
